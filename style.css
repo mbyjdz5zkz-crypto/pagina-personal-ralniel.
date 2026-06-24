@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#020617;
+    color:white;
+    overflow-x:hidden;
+}
+
+.fondo{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top, #1d4ed8, transparent 40%),
+    radial-gradient(circle at bottom, #2563eb, transparent 35%);
+    z-index:-1;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.perfil{
+    width:230px;
+    height:230px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    box-shadow:
+    0 0 25px #38bdf8,
+    0 0 60px #2563eb;
+    margin-bottom:25px;
+}
+
+h1{
+    font-size:3rem;
+    color:#38bdf8;
+    text-shadow:0 0 20px #38bdf8;
+    margin-bottom:20px;
+}
+
+.presentacion{
+    max-width:800px;
+    margin:auto;
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+.boton{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.boton:hover{
+    transform:scale(1.08);
+    background:#38bdf8;
+    box-shadow:0 0 25px #38bdf8;
+}
+
+section{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+    background:rgba(15,23,42,.7);
+    backdrop-filter:blur(10px);
+    padding:35px;
+    border-radius:25px;
+    border:1px solid rgba(56,189,248,.3);
+}
+
+h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+ul{
+    margin-left:25px;
+    line-height:2;
+}
+
+.tarjeta{
+    background:#0f172a;
+    margin-top:20px;
+    padding:25px;
+    border-radius:20px;
+    border:1px solid #1e3a8a;
+    transition:.3s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px #2563eb;
+}
+
+p{
+    line-height:1.8;
+}
+
+a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:2rem;
+    }
+
+    .perfil{
+        width:180px;
+        height:180px;
+    }
+
+    section{
+        width:95%;
+    }
+
+    .presentacion{
+        font-size:1rem;
+    }
+}
